@@ -47,26 +47,17 @@ const Header = () => {
   }, []);
 
   const getHeaderStyles = () => {
-    if (isScrolled) {
-      return isDarkSection
-        ? 'bg-white bg-opacity-10 backdrop-blur-lg border-b border-white border-opacity-20 shadow-2xl'
-        : 'bg-white bg-opacity-95 backdrop-blur-lg border-b border-gray-200 shadow-lg';
-    }
-    return 'bg-transparent';
+    // Always use white background
+    return 'bg-white border-b border-gray-200 shadow-lg';
   };
 
   const getTextColor = (isActive = false) => {
     const baseClasses = 'transition-all font-semibold hover:scale-105 transform duration-300';
 
-    if (isDarkSection) {
-      return isActive
-        ? `text-cyan-400 ${baseClasses} border-b-2 border-cyan-400 pb-1`
-        : `text-white hover:text-cyan-300 ${baseClasses}`;
-    } else {
-      return isActive
-        ? `text-blue-600 ${baseClasses} border-b-2 border-blue-600 pb-1`
-        : `text-slate-700 hover:text-slate-900 ${baseClasses}`;
-    }
+    // Always use dark text on white background
+    return isActive
+      ? `text-blue-600 ${baseClasses} border-b-2 border-blue-600 pb-1`
+      : `text-slate-700 hover:text-slate-900 ${baseClasses}`;
   };
 
   const getLogoTextColor = () => {
