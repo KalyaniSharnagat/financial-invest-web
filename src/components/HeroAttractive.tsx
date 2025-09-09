@@ -129,7 +129,7 @@ const HeroAttractive = () => {
                 <div className="relative w-full h-full rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden bg-white">
                   {/* Real Banking App Screenshot */}
                   <img
-                    src="/screen-image1.png"
+                    src="/image1.png"
                     alt="Banking App Screenshot"
                     className="w-full h-full object-cover"
                   />
